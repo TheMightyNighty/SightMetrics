@@ -209,7 +209,7 @@ Build-Schritt), geladen über TYPO3s `JavaScriptModules.php`.
 1. Version in `extension/sight_metrics/ext_emconf.php`, im `<project>`-Release
    von `Documentation/guides.xml` und in der `CHANGELOG.md`-Überschrift
    anheben, danach `./run-tests.sh` laufen lassen.
-2. Taggen: `git tag -a v2.1.1 -m "SightMetrics 2.1.1" && git push --tags`.
+2. Taggen: `git tag -a v2.1.2 -m "SightMetrics 2.1.2" && git push --tags`.
 
 Der Tag startet zwei Workflows: `image.yml` baut das Ingestion-Image und
 schiebt es nach GHCR, `ter.yml` veröffentlicht die Extension im TER. Der
@@ -218,6 +218,11 @@ TER-Job prüft zuerst den Tag gegen `ext_emconf.php` und das CHANGELOG und
 `TYPO3_API_TOKEN` fehlt. Vorausgesetzt werden der auf extensions.typo3.org
 registrierte Extension-Key `sight_metrics` und ein typo3.org-Access-Token mit
 dem Scope `extension:write`.
+
+Das Ingestion-Image wird nur bei einem Tag neu gebaut. Die Runtime-Stage führt
+`apt-get upgrade` aus, jeder Tag liefert also auch die aktuellen
+Debian-Sicherheitsupdates mit; meldet Trivy im veröffentlichten Image behebbare
+OS-Befunde, ist ein Patch-Release der Weg, es aufzufrischen.
 
 ## Versionierung & Upgrades
 

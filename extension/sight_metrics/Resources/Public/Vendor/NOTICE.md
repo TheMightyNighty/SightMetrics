@@ -4,17 +4,16 @@ Lizenztexte liegen REUSE-konform unter `LICENSES/` (Extension-Root). Zuordnung D
 siehe `REUSE.toml` (Extension-Root).
 
 ## Chart.js (chart.umd.min.js)
-- Version: 4.5.1
-- Lizenz: MIT. Copyright (c) 2014-2025 Chart.js Contributors.
+- Version: 4.6.1
+- Lizenz: MIT. Copyright (c) 2014-2026 Chart.js Contributors.
 - Enthält gebündelt **@kurkle/color** v0.3.2 (MIT, Copyright (c) 2018-2024 Jukka Kurkela,
   https://github.com/kurkle/color); der Lizenzhinweis steht als Kommentar im Bundle.
 - Quelle: https://www.chartjs.org / https://github.com/chartjs/Chart.js
 - Bezogen ueber npm (`devDependencies` in `package.json`, versionsgepinnt via
   `package-lock.json`); Datei kopiert aus `node_modules/chart.js/dist/chart.umd.min.js`
   per `npm run vendor:update` (`scripts/update-vendor.mjs`). Ehemals per Ad-hoc-`curl` von
-  jsDelivr bezogen (`https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js`) —
-  identischer Dateiinhalt (SHA-256 unveraendert), nur die Bezugsart wurde umgestellt.
-- SHA-256: 48444a82d4edcb5bec0f1965faacdde18d9c17db3063d042abada2f705c9f54a
+  jsDelivr bezogen (`https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js`).
+- SHA-256: 87364cc2b2a76a6684929e7d6b80b18a897794db38400caff1fcf1791c6925d2
 
 ## Leaflet (leaflet.js, leaflet.css, images/*.png)
 - Version: 1.9.4

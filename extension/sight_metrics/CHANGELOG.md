@@ -1,5 +1,31 @@
 # Changelog
 
+## 2.1.2 (2026-11-29)
+
+Security and maintenance release, no functional changes to the extension.
+
+### Security
+- **Ingestion image rebuilt with current Debian security updates.** The
+  published 2.1.1 image (Debian 13.7, built 2026-09-29) contained over 300 fixable
+  OS findings, 11 of them critical (among others MariaDB client libraries,
+  libbrotli, curl, Kerberos, OpenSSL, expat). The runtime stage now runs
+  `apt-get upgrade`, so fixes newer than the `debian:trixie-slim` base image
+  (e.g. `libzstd1`) are included in every build.
+- Demo app (not shipped, `demo/app/composer.lock`): TYPO3 13.4.x -> 13.4.40,
+  Symfony routing/mailer 7.4.24, expression-language 7.4.25, svg-sanitize 1.1.1.
+- Demo port 8091 is bound to `127.0.0.1` only.
+- `SECURITY.md`: recommended minimum TYPO3/PHP versions.
+
+### Changed
+- **Chart.js 4.5.1 -> 4.6.1** (bundled `Resources/Public/Vendor/chart.umd.min.js`,
+  NOTICE/REUSE updated).
+- Ingestion image declares `HEALTHCHECK NONE` (one-shot batch job); demo and
+  ingestion compose files got healthchecks; Kubernetes manifests use their own
+  namespace.
+- Dev tooling: jsdom 31, puppeteer-core ^25.16; Dependabot cooldown and
+  Conventional-Commits messages; GitHub Actions pinned to commit SHAs; Trivy
+  workflow; CI runs PHP 8.5 and Node 24.
+
 ## 2.1.1 (2026-09-29)
 
 Maintenance release, no functional changes to the extension.

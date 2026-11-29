@@ -7,7 +7,7 @@ SPDX-License-Identifier = "GPL-2.0-or-later"
 
 [[annotations]]
 path = "Resources/Public/Vendor/chart.umd.min.js"
-SPDX-FileCopyrightText = ["2014-2025 Chart.js Contributors", "2018-2024 Jukka Kurkela"]
+SPDX-FileCopyrightText = ["2014-2026 Chart.js Contributors", "2018-2024 Jukka Kurkela"]
 SPDX-License-Identifier = "MIT"
 
 [[annotations]]

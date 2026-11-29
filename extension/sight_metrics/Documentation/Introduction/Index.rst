@@ -105,7 +105,7 @@ Bundled third-party libraries
 The following JavaScript libraries are vendored (self-hosted, no CDN) under
 `Resources/Public/Vendor/`:
 
-- **Chart.js** 4.5.1 (MIT) — history chart and hourly chart
+- **Chart.js** 4.6.1 (MIT) — history chart and hourly chart
 - **Leaflet** 1.9.4 (BSD-2-Clause) — visitor map
 - **world.js** 1.1.1 — world map TopoJSON data derived from Natural Earth via
   `world-atlas`
