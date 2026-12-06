@@ -10,7 +10,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "devDependencies": {
-    "chart.js": "4.6.1",
+    "chart.js": "4.6.2",
     "jsdom": "31.0.1",
     "leaflet": "1.9.4",
     "typescript": "6.0.3"
