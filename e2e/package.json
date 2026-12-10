@@ -1,1 +1,1 @@
-{ "name": "sightmetrics-e2e", "private": true, "dependencies": { "puppeteer-core": "^25.16" } }
+{ "name": "sightmetrics-e2e", "private": true, "dependencies": { "puppeteer-core": "^26.0" } }
